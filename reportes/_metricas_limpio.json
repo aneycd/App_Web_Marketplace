@@ -1,0 +1,484 @@
+{
+  "filas_crudo": {
+    "pedidos": 99441,
+    "clientes": 99441,
+    "items": 112650,
+    "pagos": 103886,
+    "resenas": 99224,
+    "productos": 32951,
+    "vendedores": 3095,
+    "traduccion": 71
+  },
+  "filas_limpio": {
+    "pedidos": 99441,
+    "clientes": 99441,
+    "items": 112650,
+    "pagos": 99440,
+    "resenas": 98673,
+    "productos": 32951,
+    "vendedores": 3095,
+    "traduccion": 71
+  },
+  "fechas_no_nulas": {
+    "pedidos.fecha_compra": 99441,
+    "pedidos.fecha_aprobacion": 99281,
+    "pedidos.fecha_despacho": 97658,
+    "pedidos.fecha_entrega": 96476,
+    "pedidos.fecha_estimada": 99441,
+    "items.fecha_limite_envio": 112650,
+    "resenas.fecha_respuesta": 98673
+  },
+  "fechas_nulas": {
+    "pedidos.fecha_aprobacion": 160,
+    "pedidos.fecha_despacho": 1783,
+    "pedidos.fecha_entrega": 2965
+  },
+  "suma_precio": "13591643.70",
+  "suma_flete": "2256599.44",
+  "suma_pagos": "16008872.12",
+  "productos_sin_categoria": 610,
+  "categorias_sin_traduccion": [
+    {
+      "categoria": "pc_gamer",
+      "productos": 3
+    },
+    {
+      "categoria": "portateis_cozinha_e_preparadores_de_alimentos",
+      "productos": 10
+    }
+  ],
+  "productos_sin_traduccion": 13,
+  "categorias_traduccion_identica": [
+    {
+      "categoria": "audio",
+      "productos": 58
+    },
+    {
+      "categoria": "consoles_games",
+      "productos": 317
+    },
+    {
+      "categoria": "cool_stuff",
+      "productos": 789
+    },
+    {
+      "categoria": "dvds_blu_ray",
+      "productos": 48
+    },
+    {
+      "categoria": "la_cuisine",
+      "productos": 10
+    },
+    {
+      "categoria": "market_place",
+      "productos": 104
+    },
+    {
+      "categoria": "pet_shop",
+      "productos": 719
+    }
+  ],
+  "categorias_distintas": 74,
+  "resenas_entrada": 99224,
+  "resenas_salida": 98673,
+  "pedidos_con_mas_de_una_resena": 547,
+  "max_resenas_por_pedido": 3,
+  "resenas_duplicados_pedido": 0,
+  "pagos_entrada": 103886,
+  "pagos_salida": 99440,
+  "pedidos_con_mas_de_un_pago": 2961,
+  "max_pagos_por_pedido": 29,
+  "pagos_duplicados_pedido": 0,
+  "pedidos_pago_total_cero": 3,
+  "vendedores_ciudad_con_separador": 18,
+  "vendedores_filas_ciudad_cambiada": 18,
+  "vendedores_filas_estado_cambiado": 0,
+  "clientes_filas_ciudad_cambiada": 0,
+  "clientes_filas_estado_cambiado": 0,
+  "vendedores_ciudad_vacia": 0,
+  "clientes_ciudad_vacia": 0,
+  "vendedores_ciudad_con_digito": 1,
+  "vendedores_ciudad_residual": [
+    {
+      "valor_crudo": "4482255",
+      "valor_limpio": "4482255"
+    }
+  ],
+  "fecha_inconsistente_true": 189,
+  "despacho_antes_de_compra": 166,
+  "entrega_antes_de_despacho": 23,
+  "ambos_casos": 0,
+  "pedidos_sin_fechas_suficientes": 1783,
+  "tipos": {
+    "clientes.id_cliente": {
+      "columna": "id_cliente",
+      "tipo": "VARCHAR"
+    },
+    "clientes.id_cliente_unico": {
+      "columna": "id_cliente_unico",
+      "tipo": "VARCHAR"
+    },
+    "clientes.prefijo_codigo_postal": {
+      "columna": "prefijo_codigo_postal",
+      "tipo": "VARCHAR"
+    },
+    "clientes.ciudad": {
+      "columna": "ciudad",
+      "tipo": "VARCHAR"
+    },
+    "clientes.estado": {
+      "columna": "estado",
+      "tipo": "VARCHAR"
+    },
+    "items.id_pedido": {
+      "columna": "id_pedido",
+      "tipo": "VARCHAR"
+    },
+    "items.numero_item": {
+      "columna": "numero_item",
+      "tipo": "INTEGER"
+    },
+    "items.id_producto": {
+      "columna": "id_producto",
+      "tipo": "VARCHAR"
+    },
+    "items.id_vendedor": {
+      "columna": "id_vendedor",
+      "tipo": "VARCHAR"
+    },
+    "items.fecha_limite_envio": {
+      "columna": "fecha_limite_envio",
+      "tipo": "TIMESTAMP"
+    },
+    "items.precio": {
+      "columna": "precio",
+      "tipo": "DECIMAL(12,2)"
+    },
+    "items.flete": {
+      "columna": "flete",
+      "tipo": "DECIMAL(12,2)"
+    },
+    "pagos.id_pedido": {
+      "columna": "id_pedido",
+      "tipo": "VARCHAR"
+    },
+    "pagos.total_pagado": {
+      "columna": "total_pagado",
+      "tipo": "DECIMAL(12,2)"
+    },
+    "pagos.n_pagos": {
+      "columna": "n_pagos",
+      "tipo": "INTEGER"
+    },
+    "pagos.tipo_pago_principal": {
+      "columna": "tipo_pago_principal",
+      "tipo": "VARCHAR"
+    },
+    "pedidos.id_pedido": {
+      "columna": "id_pedido",
+      "tipo": "VARCHAR"
+    },
+    "pedidos.id_cliente": {
+      "columna": "id_cliente",
+      "tipo": "VARCHAR"
+    },
+    "pedidos.estado": {
+      "columna": "estado",
+      "tipo": "VARCHAR"
+    },
+    "pedidos.fecha_compra": {
+      "columna": "fecha_compra",
+      "tipo": "TIMESTAMP"
+    },
+    "pedidos.fecha_aprobacion": {
+      "columna": "fecha_aprobacion",
+      "tipo": "TIMESTAMP"
+    },
+    "pedidos.fecha_despacho": {
+      "columna": "fecha_despacho",
+      "tipo": "TIMESTAMP"
+    },
+    "pedidos.fecha_entrega": {
+      "columna": "fecha_entrega",
+      "tipo": "TIMESTAMP"
+    },
+    "pedidos.fecha_estimada": {
+      "columna": "fecha_estimada",
+      "tipo": "TIMESTAMP"
+    },
+    "pedidos.fecha_inconsistente": {
+      "columna": "fecha_inconsistente",
+      "tipo": "BOOLEAN"
+    },
+    "productos.id_producto": {
+      "columna": "id_producto",
+      "tipo": "VARCHAR"
+    },
+    "productos.categoria": {
+      "columna": "categoria",
+      "tipo": "VARCHAR"
+    },
+    "productos.categoria_ingles": {
+      "columna": "categoria_ingles",
+      "tipo": "VARCHAR"
+    },
+    "productos.longitud_nombre": {
+      "columna": "longitud_nombre",
+      "tipo": "VARCHAR"
+    },
+    "productos.longitud_descripcion": {
+      "columna": "longitud_descripcion",
+      "tipo": "VARCHAR"
+    },
+    "productos.cantidad_fotos": {
+      "columna": "cantidad_fotos",
+      "tipo": "VARCHAR"
+    },
+    "productos.peso_gramos": {
+      "columna": "peso_gramos",
+      "tipo": "VARCHAR"
+    },
+    "productos.largo_cm": {
+      "columna": "largo_cm",
+      "tipo": "VARCHAR"
+    },
+    "productos.alto_cm": {
+      "columna": "alto_cm",
+      "tipo": "VARCHAR"
+    },
+    "productos.ancho_cm": {
+      "columna": "ancho_cm",
+      "tipo": "VARCHAR"
+    },
+    "resenas.id_pedido": {
+      "columna": "id_pedido",
+      "tipo": "VARCHAR"
+    },
+    "resenas.calificacion": {
+      "columna": "calificacion",
+      "tipo": "INTEGER"
+    },
+    "resenas.fecha_respuesta": {
+      "columna": "fecha_respuesta",
+      "tipo": "TIMESTAMP"
+    },
+    "traduccion.categoria": {
+      "columna": "categoria",
+      "tipo": "VARCHAR"
+    },
+    "traduccion.categoria_ingles": {
+      "columna": "categoria_ingles",
+      "tipo": "VARCHAR"
+    },
+    "vendedores.id_vendedor": {
+      "columna": "id_vendedor",
+      "tipo": "VARCHAR"
+    },
+    "vendedores.prefijo_codigo_postal": {
+      "columna": "prefijo_codigo_postal",
+      "tipo": "VARCHAR"
+    },
+    "vendedores.ciudad": {
+      "columna": "ciudad",
+      "tipo": "VARCHAR"
+    },
+    "vendedores.estado": {
+      "columna": "estado",
+      "tipo": "VARCHAR"
+    }
+  },
+  "columnas_limpio": {
+    "pedidos": [
+      {
+        "columna": "id_pedido",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "id_cliente",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "estado",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "fecha_compra",
+        "tipo": "TIMESTAMP"
+      },
+      {
+        "columna": "fecha_aprobacion",
+        "tipo": "TIMESTAMP"
+      },
+      {
+        "columna": "fecha_despacho",
+        "tipo": "TIMESTAMP"
+      },
+      {
+        "columna": "fecha_entrega",
+        "tipo": "TIMESTAMP"
+      },
+      {
+        "columna": "fecha_estimada",
+        "tipo": "TIMESTAMP"
+      },
+      {
+        "columna": "fecha_inconsistente",
+        "tipo": "BOOLEAN"
+      }
+    ],
+    "clientes": [
+      {
+        "columna": "id_cliente",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "id_cliente_unico",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "prefijo_codigo_postal",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "ciudad",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "estado",
+        "tipo": "VARCHAR"
+      }
+    ],
+    "items": [
+      {
+        "columna": "id_pedido",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "numero_item",
+        "tipo": "INTEGER"
+      },
+      {
+        "columna": "id_producto",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "id_vendedor",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "fecha_limite_envio",
+        "tipo": "TIMESTAMP"
+      },
+      {
+        "columna": "precio",
+        "tipo": "DECIMAL(12,2)"
+      },
+      {
+        "columna": "flete",
+        "tipo": "DECIMAL(12,2)"
+      }
+    ],
+    "pagos": [
+      {
+        "columna": "id_pedido",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "total_pagado",
+        "tipo": "DECIMAL(12,2)"
+      },
+      {
+        "columna": "n_pagos",
+        "tipo": "INTEGER"
+      },
+      {
+        "columna": "tipo_pago_principal",
+        "tipo": "VARCHAR"
+      }
+    ],
+    "resenas": [
+      {
+        "columna": "id_pedido",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "calificacion",
+        "tipo": "INTEGER"
+      },
+      {
+        "columna": "fecha_respuesta",
+        "tipo": "TIMESTAMP"
+      }
+    ],
+    "productos": [
+      {
+        "columna": "id_producto",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "categoria",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "categoria_ingles",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "longitud_nombre",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "longitud_descripcion",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "cantidad_fotos",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "peso_gramos",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "largo_cm",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "alto_cm",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "ancho_cm",
+        "tipo": "VARCHAR"
+      }
+    ],
+    "vendedores": [
+      {
+        "columna": "id_vendedor",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "prefijo_codigo_postal",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "ciudad",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "estado",
+        "tipo": "VARCHAR"
+      }
+    ],
+    "traduccion": [
+      {
+        "columna": "categoria",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "categoria_ingles",
+        "tipo": "VARCHAR"
+      }
+    ]
+  }
+}

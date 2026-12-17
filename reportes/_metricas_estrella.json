@@ -1,0 +1,255 @@
+{
+  "filas_estrella": {
+    "dim_cliente": 99441,
+    "dim_producto": 32951,
+    "dim_vendedor": 3095,
+    "dim_fecha": 774,
+    "dim_pedido": 99441,
+    "hechos_ventas": 112650
+  },
+  "comparacion": {
+    "filas_limpio_items": 112650,
+    "filas_hechos_ventas": 112650,
+    "diferencia_filas": 0,
+    "suma_precio_limpio": "13591643.70",
+    "suma_precio_hechos": "13591643.70",
+    "diferencia_precio": "0.00",
+    "suma_flete_limpio": "2256599.44",
+    "suma_flete_hechos": "2256599.44",
+    "diferencia_flete": "0.00",
+    "suma_total_hechos": "15848243.14"
+  },
+  "huerfanos": {
+    "cliente": 0,
+    "producto": 0,
+    "vendedor": 0,
+    "fecha": 0,
+    "pedido": 0
+  },
+  "unicidad": {
+    "dim_cliente": {
+      "clave": "id_cliente",
+      "filas": 99441,
+      "claves_distintas": 99441,
+      "claves_duplicadas": 0,
+      "claves_nulas": 0
+    },
+    "dim_producto": {
+      "clave": "id_producto",
+      "filas": 32951,
+      "claves_distintas": 32951,
+      "claves_duplicadas": 0,
+      "claves_nulas": 0
+    },
+    "dim_vendedor": {
+      "clave": "id_vendedor",
+      "filas": 3095,
+      "claves_distintas": 3095,
+      "claves_duplicadas": 0,
+      "claves_nulas": 0
+    },
+    "dim_fecha": {
+      "clave": "fecha",
+      "filas": 774,
+      "claves_distintas": 774,
+      "claves_duplicadas": 0,
+      "claves_nulas": 0
+    },
+    "dim_pedido": {
+      "clave": "id_pedido",
+      "filas": 99441,
+      "claves_distintas": 99441,
+      "claves_duplicadas": 0,
+      "claves_nulas": 0
+    }
+  },
+  "dim_fecha": {
+    "inicio": "2016-09-04",
+    "fin": "2018-10-17",
+    "dias": 774,
+    "dia_semana_min": 1,
+    "dia_semana_max": 7,
+    "filas_hechos_fuera_de_rango": 0
+  },
+  "controles_pedido": {
+    "filas_limpio_pedidos": 99441,
+    "filas_dim_pedido": 99441,
+    "pedidos_sin_pago_en_limpio": 1,
+    "pedidos_sin_pago_con_total_cero": 1,
+    "pedidos_sin_resena_en_limpio": 768,
+    "pedidos_sin_resena_con_calificacion_nula": 768,
+    "pedidos_con_entrega": 96476,
+    "dias_entrega_nulos": 2965,
+    "entrega_tardia_verdadera": 6535,
+    "entrega_tardia_sin_entrega": 0,
+    "dias_entrega_negativos": 0,
+    "fecha_inconsistente_verdadera": 189
+  },
+  "controles_hechos": {
+    "total_distinto_de_precio_mas_flete": 0,
+    "precio_nulo": 0,
+    "flete_nulo": 0,
+    "grano_duplicado": 0,
+    "filas_sin_pedido": 0,
+    "filas_sin_fecha": 0
+  },
+  "peso_gramos": {
+    "productos": 32951,
+    "con_peso": 32949,
+    "sin_peso": 2
+  },
+  "columnas_estrella": {
+    "dim_cliente": [
+      {
+        "columna": "id_cliente",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "id_cliente_unico",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "ciudad",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "estado",
+        "tipo": "VARCHAR"
+      }
+    ],
+    "dim_producto": [
+      {
+        "columna": "id_producto",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "categoria",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "categoria_ingles",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "peso_gramos",
+        "tipo": "INTEGER"
+      }
+    ],
+    "dim_vendedor": [
+      {
+        "columna": "id_vendedor",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "ciudad",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "estado",
+        "tipo": "VARCHAR"
+      }
+    ],
+    "dim_fecha": [
+      {
+        "columna": "fecha",
+        "tipo": "DATE"
+      },
+      {
+        "columna": "anio",
+        "tipo": "BIGINT"
+      },
+      {
+        "columna": "trimestre",
+        "tipo": "BIGINT"
+      },
+      {
+        "columna": "mes",
+        "tipo": "BIGINT"
+      },
+      {
+        "columna": "dia",
+        "tipo": "BIGINT"
+      },
+      {
+        "columna": "dia_semana",
+        "tipo": "BIGINT"
+      }
+    ],
+    "dim_pedido": [
+      {
+        "columna": "id_pedido",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "estado",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "tipo_pago_principal",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "total_pagado",
+        "tipo": "DECIMAL(12,2)"
+      },
+      {
+        "columna": "n_pagos",
+        "tipo": "INTEGER"
+      },
+      {
+        "columna": "calificacion",
+        "tipo": "INTEGER"
+      },
+      {
+        "columna": "dias_entrega",
+        "tipo": "INTEGER"
+      },
+      {
+        "columna": "entrega_tardia",
+        "tipo": "BOOLEAN"
+      },
+      {
+        "columna": "fecha_inconsistente",
+        "tipo": "BOOLEAN"
+      }
+    ],
+    "hechos_ventas": [
+      {
+        "columna": "id_pedido",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "numero_item",
+        "tipo": "INTEGER"
+      },
+      {
+        "columna": "id_cliente",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "id_producto",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "id_vendedor",
+        "tipo": "VARCHAR"
+      },
+      {
+        "columna": "fecha_compra",
+        "tipo": "DATE"
+      },
+      {
+        "columna": "precio",
+        "tipo": "DECIMAL(12,2)"
+      },
+      {
+        "columna": "flete",
+        "tipo": "DECIMAL(12,2)"
+      },
+      {
+        "columna": "total",
+        "tipo": "DECIMAL(12,2)"
+      }
+    ]
+  }
+}

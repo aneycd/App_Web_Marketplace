@@ -1,0 +1,374 @@
+{
+  "tablas": {
+    "pedidos": {
+      "archivo": "olist_orders_dataset.csv",
+      "filas": 99441,
+      "columnas": [
+        "order_id",
+        "customer_id",
+        "order_status",
+        "order_purchase_timestamp",
+        "order_approved_at",
+        "order_delivered_carrier_date",
+        "order_delivered_customer_date",
+        "order_estimated_delivery_date"
+      ],
+      "nulos": {
+        "order_id": 0,
+        "customer_id": 0,
+        "order_status": 0,
+        "order_purchase_timestamp": 0,
+        "order_approved_at": 160,
+        "order_delivered_carrier_date": 1783,
+        "order_delivered_customer_date": 2965,
+        "order_estimated_delivery_date": 0
+      },
+      "clave": [
+        "order_id"
+      ],
+      "duplicados_clave": {
+        "filas_en_claves_repetidas": 0,
+        "claves_repetidas": 0,
+        "claves_distintas": 99441
+      },
+      "fechas": {
+        "order_purchase_timestamp": {
+          "min": "2016-09-04 21:15:19",
+          "max": "2018-10-17 17:30:18",
+          "ilegibles": 0
+        },
+        "order_approved_at": {
+          "min": "2016-09-15 12:16:38",
+          "max": "2018-09-03 17:40:06",
+          "ilegibles": 0
+        },
+        "order_delivered_carrier_date": {
+          "min": "2016-10-08 10:34:01",
+          "max": "2018-09-11 19:48:28",
+          "ilegibles": 0
+        },
+        "order_delivered_customer_date": {
+          "min": "2016-10-11 13:46:32",
+          "max": "2018-10-17 13:22:46",
+          "ilegibles": 0
+        },
+        "order_estimated_delivery_date": {
+          "min": "2016-09-30 00:00:00",
+          "max": "2018-11-12 00:00:00",
+          "ilegibles": 0
+        }
+      }
+    },
+    "clientes": {
+      "archivo": "olist_customers_dataset (2).csv",
+      "filas": 99441,
+      "columnas": [
+        "customer_id",
+        "customer_unique_id",
+        "customer_zip_code_prefix",
+        "customer_city",
+        "customer_state"
+      ],
+      "nulos": {
+        "customer_id": 0,
+        "customer_unique_id": 0,
+        "customer_zip_code_prefix": 0,
+        "customer_city": 0,
+        "customer_state": 0
+      },
+      "clave": [
+        "customer_id"
+      ],
+      "duplicados_clave": {
+        "filas_en_claves_repetidas": 0,
+        "claves_repetidas": 0,
+        "claves_distintas": 99441
+      }
+    },
+    "items": {
+      "archivo": "olist_order_items_dataset.csv",
+      "filas": 112650,
+      "columnas": [
+        "order_id",
+        "order_item_id",
+        "product_id",
+        "seller_id",
+        "shipping_limit_date",
+        "price",
+        "freight_value"
+      ],
+      "nulos": {
+        "order_id": 0,
+        "order_item_id": 0,
+        "product_id": 0,
+        "seller_id": 0,
+        "shipping_limit_date": 0,
+        "price": 0,
+        "freight_value": 0
+      },
+      "clave": [
+        "order_id",
+        "order_item_id"
+      ],
+      "duplicados_clave": {
+        "filas_en_claves_repetidas": 0,
+        "claves_repetidas": 0,
+        "claves_distintas": 112650
+      },
+      "fechas": {
+        "shipping_limit_date": {
+          "min": "2016-09-19 00:15:34",
+          "max": "2020-04-09 22:35:08",
+          "ilegibles": 0
+        }
+      },
+      "montos": {
+        "price": {
+          "min": 0.85,
+          "max": 6735.0,
+          "suma": 13591643.70001419,
+          "ilegibles": 0
+        },
+        "freight_value": {
+          "min": 0.0,
+          "max": 409.68,
+          "suma": 2256599.4400002267,
+          "ilegibles": 0
+        }
+      }
+    },
+    "pagos": {
+      "archivo": "olist_order_payments_dataset.csv",
+      "filas": 103886,
+      "columnas": [
+        "order_id",
+        "payment_sequential",
+        "payment_type",
+        "payment_installments",
+        "payment_value"
+      ],
+      "nulos": {
+        "order_id": 0,
+        "payment_sequential": 0,
+        "payment_type": 0,
+        "payment_installments": 0,
+        "payment_value": 0
+      },
+      "clave": [
+        "order_id",
+        "payment_sequential"
+      ],
+      "duplicados_clave": {
+        "filas_en_claves_repetidas": 0,
+        "claves_repetidas": 0,
+        "claves_distintas": 103886
+      },
+      "montos": {
+        "payment_value": {
+          "min": 0.0,
+          "max": 13664.08,
+          "suma": 16008872.119998764,
+          "ilegibles": 0
+        }
+      }
+    },
+    "resenas": {
+      "archivo": "olist_order_reviews_dataset.csv",
+      "filas": 99224,
+      "columnas": [
+        "review_id",
+        "order_id",
+        "review_score",
+        "review_comment_title",
+        "review_comment_message",
+        "review_creation_date",
+        "review_answer_timestamp"
+      ],
+      "nulos": {
+        "review_id": 0,
+        "order_id": 0,
+        "review_score": 0,
+        "review_comment_title": 87658,
+        "review_comment_message": 58256,
+        "review_creation_date": 0,
+        "review_answer_timestamp": 0
+      },
+      "clave": [
+        "review_id"
+      ],
+      "duplicados_clave": {
+        "filas_en_claves_repetidas": 1603,
+        "claves_repetidas": 789,
+        "claves_distintas": 98410
+      },
+      "fechas": {
+        "review_creation_date": {
+          "min": "2016-10-02 00:00:00",
+          "max": "2018-08-31 00:00:00",
+          "ilegibles": 0
+        },
+        "review_answer_timestamp": {
+          "min": "2016-10-07 18:32:28",
+          "max": "2018-10-29 12:27:35",
+          "ilegibles": 0
+        }
+      }
+    },
+    "productos": {
+      "archivo": "olist_products_dataset.csv",
+      "filas": 32951,
+      "columnas": [
+        "product_id",
+        "product_category_name",
+        "product_name_lenght",
+        "product_description_lenght",
+        "product_photos_qty",
+        "product_weight_g",
+        "product_length_cm",
+        "product_height_cm",
+        "product_width_cm"
+      ],
+      "nulos": {
+        "product_id": 0,
+        "product_category_name": 610,
+        "product_name_lenght": 610,
+        "product_description_lenght": 610,
+        "product_photos_qty": 610,
+        "product_weight_g": 2,
+        "product_length_cm": 2,
+        "product_height_cm": 2,
+        "product_width_cm": 2
+      },
+      "clave": [
+        "product_id"
+      ],
+      "duplicados_clave": {
+        "filas_en_claves_repetidas": 0,
+        "claves_repetidas": 0,
+        "claves_distintas": 32951
+      }
+    },
+    "vendedores": {
+      "archivo": "olist_sellers_dataset.csv",
+      "filas": 3095,
+      "columnas": [
+        "seller_id",
+        "seller_zip_code_prefix",
+        "seller_city",
+        "seller_state"
+      ],
+      "nulos": {
+        "seller_id": 0,
+        "seller_zip_code_prefix": 0,
+        "seller_city": 0,
+        "seller_state": 0
+      },
+      "clave": [
+        "seller_id"
+      ],
+      "duplicados_clave": {
+        "filas_en_claves_repetidas": 0,
+        "claves_repetidas": 0,
+        "claves_distintas": 3095
+      }
+    },
+    "traduccion": {
+      "archivo": "product_category_name_translation.csv",
+      "filas": 71,
+      "columnas": [
+        "product_category_name",
+        "product_category_name_english"
+      ],
+      "nulos": {
+        "product_category_name": 0,
+        "product_category_name_english": 0
+      },
+      "clave": [
+        "product_category_name"
+      ],
+      "duplicados_clave": {
+        "filas_en_claves_repetidas": 0,
+        "claves_repetidas": 0,
+        "claves_distintas": 71
+      }
+    }
+  },
+  "hallazgos": {
+    "productos_sin_categoria": 610,
+    "review_id_distintos_repetidos": 789,
+    "filas_en_review_id_repetidos": 1603,
+    "pedidos_con_mas_de_una_resena": 547,
+    "pedidos_sin_items": 775,
+    "pedidos_sin_pago": 1,
+    "pedidos_sin_resena": 768,
+    "categorias_sin_traduccion": [
+      "pc_gamer",
+      "portateis_cozinha_e_preparadores_de_alimentos"
+    ],
+    "despacho_antes_de_compra": 166,
+    "entrega_antes_de_despacho": 23,
+    "pedidos_con_fechas_incoherentes": 189,
+    "ciudades_vendedor_mal_escritas_total": 18,
+    "ciudades_vendedor_mal_escritas_ejemplos": [
+      {
+        "valor": "4482255",
+        "vendedores": 1
+      },
+      {
+        "valor": "auriflama/sp",
+        "vendedores": 1
+      },
+      {
+        "valor": "barbacena/ minas gerais",
+        "vendedores": 1
+      },
+      {
+        "valor": "carapicuiba / sao paulo",
+        "vendedores": 1
+      },
+      {
+        "valor": "cariacica / es",
+        "vendedores": 1
+      },
+      {
+        "valor": "jacarei / sao paulo",
+        "vendedores": 1
+      },
+      {
+        "valor": "maua/sao paulo",
+        "vendedores": 1
+      },
+      {
+        "valor": "mogi das cruzes / sp",
+        "vendedores": 1
+      },
+      {
+        "valor": "novo hamburgo, rio grande do sul, brasil",
+        "vendedores": 1
+      },
+      {
+        "valor": "pinhais/pr",
+        "vendedores": 1
+      }
+    ],
+    "customer_id_distintos": 99441,
+    "customer_unique_id_distintos": 96096,
+    "personas_con_mas_de_un_customer_id": 2997,
+    "max_items_por_pedido": 21,
+    "max_pagos_por_pedido": 29,
+    "max_resenas_por_pedido": 3,
+    "pedidos_en_clientes_sin_pedido": 0,
+    "pedidos_sin_cliente": 0,
+    "estados_pedido": {
+      "delivered": 96478,
+      "shipped": 1107,
+      "canceled": 625,
+      "unavailable": 609,
+      "invoiced": 314,
+      "processing": 301,
+      "created": 5,
+      "approved": 2
+    },
+    "productos_sin_dimensiones": 2
+  }
+}

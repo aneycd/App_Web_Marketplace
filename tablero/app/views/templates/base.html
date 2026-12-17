@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>{% block titulo %}Tablero Olist · Marketplace{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div class="pagina">
+    <header class="cabecera">
+      <div class="cabecera-texto">
+        <h1 class="titulo">Tablero Olist · Marketplace</h1>
+        <p class="subtitulo">Ventas, entregas y satisfacción · 2016 a 2018</p>
+      </div>
+      <p class="fuente">
+        <span class="fuente-etiqueta">Fuente de los datos</span>
+        Modelo estrella en Supabase
+      </p>
+    </header>
+
+    {% block filtros %}
+    <section class="barra-filtros" aria-label="Filtros del tablero">
+      <div class="campo-filtro">
+        <label for="filtro-anio">Año de la compra</label>
+        <select id="filtro-anio" data-filtro="anio">
+          {% if filtros and filtros.anios %}
+            {% for opcion in filtros.anios %}
+            <option value="{{ opcion.valor }}"{% if filtros_iniciales and opcion.valor == filtros_iniciales.anio %} selected{% endif %}>{{ opcion.etiqueta }}</option>
+            {% endfor %}
+          {% else %}
+            <option value="Todos" selected>Todos</option>
+          {% endif %}
+        </select>
+      </div>
+
+      <div class="campo-filtro">
+        <label for="filtro-estado">Estado del cliente</label>
+        <select id="filtro-estado" data-filtro="estado">
+          {% if filtros and filtros.estados %}
+            {% for opcion in filtros.estados %}
+            <option value="{{ opcion.valor }}"{% if filtros_iniciales and opcion.valor == filtros_iniciales.estado %} selected{% endif %}>{{ opcion.etiqueta }}</option>
+            {% endfor %}
+          {% else %}
+            <option value="Todos" selected>Todos</option>
+          {% endif %}
+        </select>
+      </div>
+
+      <button type="button" id="boton-limpiar" class="boton-limpiar">Limpiar filtros</button>
+      <p id="estado-carga" class="estado-carga" role="status" aria-live="polite">Cargando datos...</p>
+    </section>
+    {% endblock %}
+
+    <div id="aviso-error" class="aviso-error" role="alert" aria-live="assertive" hidden></div>
+
+    {% if error_inicial %}
+    <div class="aviso-error aviso-error--inicial" role="alert">
+      {{ error_inicial }}
+    </div>
+    {% endif %}
+
+    <ul id="aviso-advertencias" class="advertencias" aria-live="polite" hidden></ul>
+
+    <main class="contenido">
+      {% block contenido %}{% endblock %}
+    </main>
+
+    <footer class="pie">
+      <p class="pie-texto">Universidad Fundepos · Técnico en IA Empresarial · Módulo 4</p>
+      <p class="pie-fecha" id="pie-fecha">Fecha de la consulta: —</p>
+    </footer>
+  </div>
+
+  <noscript>
+    <div class="aviso-error aviso-error--inicial" role="alert">
+      Este tablero necesita JavaScript activado para mostrar los indicadores y los gráficos.
+    </div>
+  </noscript>
+
+  {% block scripts %}
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="{{ url_for('static', filename='js/graficos.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/tablero.js') }}"></script>
+  {% endblock %}
+</body>
+</html>

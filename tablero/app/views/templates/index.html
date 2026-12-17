@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block contenido %}
+<section class="indicadores" aria-label="Indicadores generales">
+  <article class="indicador">
+    <p class="indicador-valor" id="kpi-ventas">—</p>
+    <p class="indicador-nombre">Ventas</p>
+    <p class="indicador-nota" id="kpi-flete"></p>
+  </article>
+  <article class="indicador">
+    <p class="indicador-valor" id="kpi-pedidos">—</p>
+    <p class="indicador-nombre">Pedidos</p>
+  </article>
+  <article class="indicador">
+    <p class="indicador-valor" id="kpi-ticket">—</p>
+    <p class="indicador-nombre">Ticket promedio</p>
+  </article>
+  <article class="indicador">
+    <p class="indicador-valor" id="kpi-clientes">—</p>
+    <p class="indicador-nombre">Clientes</p>
+  </article>
+  <article class="indicador">
+    <p class="indicador-valor" id="kpi-calificacion">—</p>
+    <p class="indicador-nombre">Calificación promedio</p>
+  </article>
+  <article class="indicador">
+    <p class="indicador-valor" id="kpi-tardias">—</p>
+    <p class="indicador-nombre">Entregas tardías</p>
+  </article>
+</section>
+
+<section class="rejilla-tablero" aria-label="Preguntas de negocio">
+  <article class="tarjeta tarjeta-ancha">
+    <h2 class="pregunta">¿Cuánto vendemos y cómo evolucionan las ventas mes a mes?</h2>
+    <div class="grafico grafico-alto">
+      <canvas id="grafico-ventas" role="img" aria-label="Evolución mensual de las ventas en reales"></canvas>
+      <p class="vacio" id="vacio-ventas" hidden>Sin datos para este filtro.</p>
+    </div>
+    <p class="lectura" id="lectura-ventas"></p>
+  </article>
+
+  <article class="tarjeta">
+    <h2 class="pregunta">¿Qué categorías concentran las ventas? (Pareto)</h2>
+    <div class="grafico grafico-medio grafico-categorias">
+      <canvas id="grafico-categorias" role="img" aria-label="Ventas de las categorías principales y porcentaje acumulado"></canvas>
+      <p class="vacio" id="vacio-categorias" hidden>Sin datos para este filtro.</p>
+    </div>
+    <p class="lectura" id="lectura-categorias"></p>
+  </article>
+
+  <article class="tarjeta">
+    <h2 class="pregunta">¿En qué estados de Brasil están nuestros clientes?</h2>
+    <div class="grafico grafico-medio">
+      <canvas id="grafico-estados" role="img" aria-label="Ventas por estado del cliente"></canvas>
+      <p class="vacio" id="vacio-estados" hidden>Sin datos para este filtro.</p>
+    </div>
+    <p class="lectura" id="lectura-estados"></p>
+  </article>
+
+  <article class="tarjeta">
+    <h2 class="pregunta">¿Cómo pagan los clientes?</h2>
+    <div class="grafico grafico-anillo">
+      <canvas id="grafico-pagos" role="img" aria-label="Porcentaje de pedidos por tipo de pago"></canvas>
+      <p class="vacio" id="vacio-pagos" hidden>Sin datos para este filtro.</p>
+    </div>
+    <ul class="leyenda-pagos" id="leyenda-pagos" aria-label="Tipos de pago y su porcentaje"></ul>
+    <p class="lectura" id="lectura-pagos"></p>
+  </article>
+
+  <article class="tarjeta">
+    <h2 class="pregunta">¿Entregamos a tiempo?</h2>
+    <div class="grafico grafico-medio">
+      <canvas id="grafico-entrega" role="img" aria-label="Días promedio de entrega y porcentaje de entregas tardías por mes"></canvas>
+      <p class="vacio" id="vacio-entrega" hidden>Sin datos para este filtro.</p>
+    </div>
+    <p class="lectura" id="lectura-entrega"></p>
+  </article>
+
+  <article class="tarjeta">
+    <h2 class="pregunta">¿Qué tan satisfechos quedan los clientes y cuánto pesa una entrega tardía?</h2>
+    <div class="contenido-doble">
+      <div class="grafico grafico-medio">
+        <canvas id="grafico-satisfaccion" role="img" aria-label="Distribución de calificaciones de 1 a 5 estrellas"></canvas>
+        <p class="vacio" id="vacio-satisfaccion" hidden>Sin datos para este filtro.</p>
+      </div>
+      <div class="cifras-satisfaccion">
+        <div class="cifra cifra--tiempo">
+          <span class="cifra-numero" id="p6-tiempo">—</span>
+          <span class="cifra-texto">Promedio con entrega a tiempo</span>
+        </div>
+        <div class="cifra cifra--tardia">
+          <span class="cifra-numero" id="p6-tardio">—</span>
+          <span class="cifra-texto">Promedio con entrega tardía</span>
+        </div>
+      </div>
+    </div>
+    <p class="lectura" id="lectura-satisfaccion"></p>
+  </article>
+
+  <article class="tarjeta">
+    <h2 class="pregunta">¿Quiénes son los vendedores que más venden?</h2>
+    <div class="tabla-envoltura">
+      <table class="tabla-vendedores">
+        <caption class="sr-only">Los diez vendedores con más ventas en el filtro seleccionado</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="posicion">#</th>
+            <th scope="col">Vendedor</th>
+            <th scope="col">Ciudad</th>
+            <th scope="col">Estado</th>
+            <th scope="col" class="num">Ventas</th>
+            <th scope="col" class="num">Pedidos</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-vendedores">
+          <tr><td colspan="6" class="tabla-vacia">Cargando datos...</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lectura" id="lectura-vendedores"></p>
+  </article>
+</section>
+{% endblock %}

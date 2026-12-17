@@ -1,0 +1,1 @@
+"""Modelos: acceso a Supabase y consultas de negocio."""

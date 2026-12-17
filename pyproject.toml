@@ -1,0 +1,11 @@
+[project]
+name = "market-place"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=2.0.1",
+    "flask>=3.1.3",
+    "pandas>=3.1.2",
+    "psycopg2-binary>=2.9.13",
+    "python-dotenv>=1.2.4",
+]

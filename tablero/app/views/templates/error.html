@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block titulo %}Error {{ codigo }} · Tablero Olist{% endblock %}
+
+{% block filtros %}{% endblock %}
+
+{% block contenido %}
+<section class="tarjeta tarjeta-error">
+  <p class="error-codigo">Error {{ codigo }}</p>
+  <h2 class="error-mensaje">{{ mensaje }}</h2>
+  <p class="error-ayuda">Vuelva a la <a href="{{ url_for('tablero.index') }}">página principal del tablero</a> e intente de nuevo.</p>
+</section>
+{% endblock %}
+
+{% block scripts %}{% endblock %}

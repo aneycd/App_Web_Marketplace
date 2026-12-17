@@ -1,0 +1,15 @@
+# Secretos
+.env
+
+# Entornos y caché de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Datos locales (nunca se suben)
+olist.duckdb
+Insumos/
+
+# Estado de ejecución de la app
+app/estado/estado_ejecucion.json
+app/estado/logs/

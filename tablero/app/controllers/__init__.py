@@ -1,0 +1,1 @@
+"""Controladores: rutas de Flask del tablero."""
